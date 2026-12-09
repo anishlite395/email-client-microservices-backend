@@ -275,6 +275,22 @@ Auth Service → Kafka → Email Service
 
 ---
 
+## Screenshots
+<table>
+  <tr>
+    <td><img src="screenshots/Project-EM-1.png" width="400"></td>
+    <td><img src="screenshots/Project-EM-2.png" width="400"></td>
+    <td><img src="screenshots/Project-EM-3.png" width="400"></td>
+    <td><img src="screenshots/Project-EM-4.png" width="400"></td>
+    <td><img src="screenshots/Project-EM-5.png" width="400"></td>
+    <td><img src="screenshots/Project-EM-6.png" width="400"></td>
+    <td><img src="screenshots/Project-EM-7.png" width="400"></td>
+    <td><img src="screenshots/Project-EM-8.png" width="400"></td>
+    <td><img src="screenshots/Project-EM-9.png" width="400"></td>
+    <td><img src="screenshots/Project-EM-10.png" width="400"></td>
+  </tr>
+</table>
+
 # 👨‍💻 AUTHOR
 
 Anish N
